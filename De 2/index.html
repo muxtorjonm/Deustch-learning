@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="uz">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Deutsch Schritt für Schritt | 0–B1</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <div class="brand"><span class="mark"><i></i><i></i><i></i></span>Deutsch <small>0 → B1</small></div>
+    <div class="progress" id="segs" role="progressbar" aria-label="Umumiy progress"></div>
+    <span id="progressText">0 / 0 dars</span>
+    <button id="themeToggle" class="theme-toggle" type="button" aria-label="Rang mavzusini almashtirish" title="Rang mavzusini almashtirish">☾</button>
+  </header>
+  <div class="layout">
+    <aside>
+      <div class="nav-intro">
+        <span class="eyebrow">O‘QUV REJASI</span>
+        <h2>O‘z yo‘lingni tanla</h2>
+        <p>0 dan B1 darajagacha bosqichma-bosqich.</p>
+      </div>
+      <label class="search-wrap" for="lessonSearch">
+        <span aria-hidden="true">⌕</span>
+        <input id="lessonSearch" type="search" placeholder="Darsni qidirish…" autocomplete="off">
+        <kbd>/</kbd>
+      </label>
+      <label class="filter-label" for="stageFilter">Daraja bo‘yicha</label>
+      <select id="stageFilter">
+        <option value="all">Barcha darajalar</option>
+        <option value="0">Boshlang‘ich</option>
+        <option value="A1">A1</option>
+        <option value="A2">A2</option>
+        <option value="B1">B1</option>
+        <option value="saved">Saqlangan darslar</option>
+      </select>
+      <nav id="nav" aria-label="Darslar"></nav>
+      <p id="emptyNav" class="empty-nav" hidden>Bu qidiruvga mos dars topilmadi.</p>
+      <button id="reset" class="ghost">Progressni tozalash</button>
+    </aside>
+    <main>
+      <section class="welcome">
+        <div class="welcome-copy">
+          <span class="eyebrow">DEUTSCH · 0 → B1</span>
+          <h1>Har kuni ozgina.<br><em>Nemischada katta qadam.</em></h1>
+          <p>Qisqa darslar, talaffuz mashqlari va kundalik hayotga yaqin topshiriqlar bilan o‘rgan.</p>
+          <button id="continue" class="continue-btn" type="button">Darsni davom ettirish <span aria-hidden="true">→</span></button>
+          <a class="continue-btn exam-link" href="exam.html">4 ko‘nikma: imtihon mashqlari <span aria-hidden="true">↗</span></a>
+        </div>
+        <div class="welcome-art" aria-hidden="true">
+          <div class="art-sun"></div><div class="art-book">Aa</div>
+          <span class="art-word">Guten Tag!</span>
+          <span class="art-dot art-dot-one"></span><span class="art-dot art-dot-two"></span>
+        </div>
+      </section>
+      <section class="overview" aria-label="O‘quv statistikasi">
+        <div class="overview-card"><span class="overview-icon">✦</span><div><strong id="statDone">0</strong><span>Tugatilgan dars</span></div></div>
+        <div class="overview-card"><span class="overview-icon">◎</span><div><strong id="statRemaining">0</strong><span>Oldinda darslar</span></div></div>
+        <div class="overview-card"><span class="overview-icon">↗</span><div><strong id="statPercent">0%</strong><span>Umumiy natija</span></div></div>
+      </section>
+      <article id="lesson"></article>
+      <div class="controls">
+        <button id="prev" class="ghost">← Oldingi</button>
+        <button id="complete">Darsni tugatdim ✓</button>
+        <button id="next" class="ghost">Keyingi →</button>
+      </div>
+      <section class="tip">
+        <p><b>Rang kodi:</b> otlarning artikli rangda ko‘rsatiladi:
+          <span class="art der">der</span> <span class="art die">die</span> <span class="art das">das</span>.
+          Otni har doim artikli bilan yodla.</p>
+        <p><b>Usul:</b> qoidani o‘qi, jumlalarni eshitib takrorla, savolga javob ber, so‘ng noodatiy mashqni bajar. Klaviaturada ← va → tugmalari darslar orasida o‘tadi.</p>
+      </section>
+      <section class="tip">
+        <p><b>Qo‘shimcha manbalar</b> (internet kerak):</p>
+        <p>• <a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Nicos+Weg+Deutsch+lernen">Nicos Weg</a> — Deutsche Welle’ning A1–B1 bepul kursi</p>
+        <p>• <a target="_blank" rel="noopener" href="https://www.youtube.com/results?search_query=Easy+German">Easy German</a> — ko‘cha suhbatlari, tinglab tushunish uchun</p>
+        <p>• <a target="_blank" rel="noopener" href="https://www.goethe.de">Goethe-Institut</a> — mashqlar va imtihon namunalari</p>
+      </section>
+    </main>
+  </div>
+  <footer>Offline ishlaydi • HTML, CSS, JavaScript</footer>
+  <script src="lessons.js"></script>
+  <script src="grammar.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

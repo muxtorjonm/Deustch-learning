@@ -1,0 +1,125 @@
+<!doctype html>
+<html lang="uz">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta
+      name="description"
+      content="Nemis tili Lesen, Hören, Schreiben va Sprechen mashqlari 0 dan B1 gacha."
+    />
+    <title>Deutsch Prüfungstraining | 0–B1</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+    <link rel="stylesheet" href="exam.css" />
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="index.html">Deutsch <small>0 → B1</small></a
+      ><a class="back" href="index.html">← Darslarga qaytish</a>
+    </header>
+    <main>
+      <section class="hero">
+        <span class="eyebrow">GOETHE-ZERTIFIKAT FORMATIGA TAYYORGARLIK</span>
+        <h1>4 ko‘nikma. Bitta maqsad: B1.</h1>
+        <p>
+          Lesen, Hören, Schreiben va Sprechen bo‘yicha bosqichma-bosqich mashq
+          qil. Har bir topshiriqning ko‘rsatmasi, javobi yoki baholash mezoni
+          bor.
+        </p>
+        <p class="notice">
+          <b>Muhim:</b> interaktiv mashqlar imtihon formatiga moslab tuzilgan
+          original trening topshiriqlaridir. Rasmiy Goethe namunaviy testlari va
+          haqiqiy audio/video materiallar pastdagi manbalarda berilgan. Hören
+          dagi “Tinglash” tugmasi brauzer ovozidan foydalanadi, rasmiy imtihon
+          audiosi emas.
+        </p>
+      </section>
+      <section class="selector">
+        <div class="field">
+          <label for="level">Daraja</label
+          ><select id="level">
+            <option value="0">0 — tayyorlov</option>
+            <option value="A1" selected>A1 — boshlang‘ich</option>
+            <option value="A2">A2 — elementar</option>
+            <option value="B1">B1 — mustaqil</option>
+          </select>
+        </div>
+        <div class="field">
+          <label for="skill">Imtihon bo‘limi</label
+          ><select id="skill">
+            <option value="lesen">📖 Lesen — o‘qish</option>
+            <option value="hoeren">🎧 Hören — tinglash</option>
+            <option value="schreiben">✍️ Schreiben — yozish</option>
+            <option value="sprechen">🗣️ Sprechen — gapirish</option>
+          </select>
+        </div>
+      </section>
+      <nav class="skill-tabs" aria-label="Ko‘nikmalar">
+        <button data-skill="lesen" class="active">📖 Lesen</button
+        ><button data-skill="hoeren">🎧 Hören</button
+        ><button data-skill="schreiben">✍️ Schreiben</button
+        ><button data-skill="sprechen">🗣️ Sprechen</button>
+      </nav>
+      <section id="task" class="task" aria-live="polite"></section>
+      <section class="official">
+        <h2>Rasmiy Goethe imtihon materiallari</h2>
+        <p>
+          Quyidagi sahifalarda Goethe-Institut joylagan bepul
+          Modellsatz/Übungssatz, topshiriqlar, audio va ayrim darajalarda video
+          namunalar mavjud. Imtihon topshiradigan formatni shu materiallar bilan
+          tekshir.
+        </p>
+        <div class="official-grid">
+          <article>
+            <h3>A1 — Start Deutsch 1</h3>
+            <p>
+              Lesen, Hören, Schreiben, Sprechen uchun rasmiy namunaviy testlar,
+              audio va og‘zaki imtihon videosi.
+            </p>
+            <a
+              href="https://www.goethe.de/ins/de/de/m/prf/prf/gzsd1/ueb.html"
+              target="_blank"
+              rel="noopener"
+              >A1 rasmiy materiallari ↗</a
+            >
+          </article>
+          <article>
+            <h3>A2 — Goethe-Zertifikat A2</h3>
+            <p>
+              To‘rt modul uchun bepul trening; kattalar va yoshlar uchun alohida
+              variantlar.
+            </p>
+            <a
+              href="https://www.goethe.de/de/spr/prf/ueb/pa2.html"
+              target="_blank"
+              rel="noopener"
+              >A2 rasmiy materiallari ↗</a
+            >
+          </article>
+          <article>
+            <h3>B1 — Goethe-Zertifikat B1</h3>
+            <p>
+              Lesen (Teil 1–5), Hören (Teil 1–4), Schreiben (Teil 1–3), Sprechen
+              (Teil 1–3) bo‘yicha rasmiy model testlar.
+            </p>
+            <a
+              href="https://www.goethe.de/de/spr/prf/ueb/pb1.html"
+              target="_blank"
+              rel="noopener"
+              >B1 rasmiy materiallari ↗</a
+            >
+          </article>
+        </div>
+        <p class="small">
+          0 daraja Goethe imtihon darajasi emas — A1 ga tayyorlov bosqichi.
+          Rasmiy imtihon topshiriqlari to‘liq ko‘chirilmagan; rasmiy manbalarga
+          havola berilgan.
+        </p>
+      </section>
+    </main>
+    <footer>
+      Deutsch Schritt für Schritt • Offline mashqlar, rasmiy manbalar uchun
+      internet kerak
+    </footer>
+    <script src="exam.js"></script>
+  </body>
+</html>
